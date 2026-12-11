@@ -64,11 +64,25 @@ A plataforma tem como objetivo integrar o comércio eletrônico de produtos agro
 | EJS | Renderização de páginas dinâmicas |
 | PostgreSQL | Banco de dados relacional |
 
-## 🖥️ Demonstração
 
-Uma versão demonstrativa está sendo planejada para permitir a exploração das funcionalidades da plataforma em um ambiente independente, utilizando dados fictícios e temporários.
+## 🖥️ Demonstração interativa
 
-**Status:** Em preparação.
+[![Testar ConnectField](https://img.shields.io/badge/Testar%20ConnectField-15803D?style=for-the-badge)](https://connectfield-demo.onrender.com/demo)
+
+Explore a plataforma diretamente pelo navegador.
+
+- Acesso gratuito.
+- Sem necessidade de cadastro, e-mail ou senha.
+- Acesso às áreas administrativa e do cliente.
+- Funcionalidades interativas com dados fictícios.
+- Sessões independentes e alterações temporárias.
+- Nenhuma transação comercial real.
+
+> A primeira inicialização pode demorar aproximadamente
+> um minuto devido à hospedagem gratuita.
+
+> Utilize exclusivamente dados fictícios.
+
 
 ## 🔒 Código-fonte
 
